@@ -1,0 +1,61 @@
+name: 功能建议 / 新技能提案
+description: 建议新增技能、改进现有提示词或文档
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出新技能或改进建议！请尽量说明使用场景与期望效果。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议类型
+      options:
+        - 新增技能
+        - 改进现有技能
+        - 文档与示例改进
+        - npm 包与工程配置
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与痛点
+      description: 你希望在什么场景下使用？目前的做法有什么问题？
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 描述你期待的技能能力、提示词流程或文档改进方式。
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: 示例输入与期望输出
+      description: 提供一个具体例子，帮助我们理解目标效果。
+      render: markdown
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案与补充说明
+      description: 是否考虑过其他做法？是否有参考案例？
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，确认没有重复建议
+          required: true
+        - label: 我愿意在得到认可后提交 PR 实现该建议
+          required: false

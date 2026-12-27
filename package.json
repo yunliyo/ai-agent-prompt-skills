@@ -1,0 +1,53 @@
+{
+  "name": "ai-agent-prompt&skills",
+  "version": "1.0.0",
+  "description": "自用的 AI 提示词与 Agent 技能集合：诗词创作、技术写作、社媒创作与公文写作，开箱即用的 SKILL.md 技能库。",
+  "keywords": [
+    "ai",
+    "ai-agent",
+    "agent-skills",
+    "skills",
+    "prompts",
+    "prompt-engineering",
+    "llm",
+    "claude-code",
+    "technical-writing",
+    "poem-creation",
+    "social-media",
+    "official-writing",
+    "提示词",
+    "技能",
+    "写作"
+  ],
+  "homepage": "https://github.com/yunliyo/ai-agent-prompt&skills#readme",
+  "bugs": {
+    "url": "https://github.com/yunliyo/ai-agent-prompt&skills/issues",
+    "email": "yunliyo777@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunliyo/ai-agent-prompt&skills.git"
+  },
+  "license": "(Apache-2.0 AND CC-BY-NC-SA-4.0)",
+  "author": {
+    "name": "yunliyo",
+    "url": "https://github.com/yunliyo"
+  },
+  "files": [
+    "poem-creation",
+    "technical-writing",
+    "social-media-creation",
+    "official-writing",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENCE-CC-BY-NC-SA"
+  ],
+  "scripts": {
+    "check": "npm pack --dry-run"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

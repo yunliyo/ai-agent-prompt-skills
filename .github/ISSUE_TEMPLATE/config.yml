@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全问题报告
+    url: https://github.com/yunliyo/ai-agent-prompt&skills/security/advisories/new
+    about: 请勿通过公开 Issue 报告安全漏洞，使用私密 Security Advisories。
+  - name: 贡献指南
+    url: https://github.com/yunliyo/ai-agent-prompt&skills/blob/main/CONTRIBUTING.md
+    about: 了解技能规范、提交约定与 Pull Request 流程。
+  - name: 行为准则
+    url: https://github.com/yunliyo/ai-agent-prompt&skills/blob/main/CODE_OF_CONDUCT.md
+    about: 参与社区前请阅读并遵守社区行为准则。

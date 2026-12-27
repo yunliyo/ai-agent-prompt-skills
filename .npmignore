@@ -1,0 +1,10 @@
+# 发布内容由 package.json 的 files 字段白名单控制
+.github/
+.git/
+node_modules/
+
+# 日志与临时文件
+*.log
+*.tgz
+.DS_Store
+Thumbs.db

@@ -1,0 +1,59 @@
+name: Bug 反馈
+description: 反馈技能内容、文档或 npm 包的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你的反馈！请尽量提供完整信息，帮助我们快速定位问题。
+        如果是安全漏洞，请勿在此提交，请参考 [安全策略](https://github.com/yunliyo/ai-agent-prompt&skills/blob/main/SECURITY.md) 私下报告。
+
+  - type: input
+    id: target
+    attributes:
+      label: 相关技能 / 文件
+      description: 问题出在哪个技能或文件？
+      placeholder: 例如 poem-creation/SKILL.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请清晰、简洁地描述你遇到的问题。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现方式 / 示例输入
+      description: 请提供触发问题的提示词、输入内容、期望结果与实际结果。
+      render: markdown
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 使用环境
+      description: 使用的工具、模型版本与 npm 包版本。
+      placeholder: 例如 Claude Code / Cursor / 直接对话；模型名称；ai-agent-prompt&skills 版本
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图、日志或其他有助于排查的信息。
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue，确认没有重复问题
+          required: true
+        - label: 我已阅读贡献指南与安全策略
+          required: true
